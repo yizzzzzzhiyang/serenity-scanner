@@ -1,0 +1,4 @@
+# Hermes Agent files
+.env
+.DS_Store
+*.log
